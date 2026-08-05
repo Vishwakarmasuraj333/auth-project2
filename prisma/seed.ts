@@ -14,7 +14,6 @@ async function main() {
       email: "admin@example.com",
       password,
       role: "ADMIN",
-      isVerified: true,
     },
   });
 
@@ -26,7 +25,6 @@ async function main() {
       email: "user@example.com",
       password,
       role: "USER",
-      isVerified: true,
     },
   });
 
